@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = ROOT / "output"
 
 USER_AGENT = (
-    "ustc-china-blacklist/1.0 "
+    "blacklist/1.0 "
     "(GitHub Actions; contact repository owner)"
 )
 
@@ -333,7 +333,7 @@ def routeros_escape(value: str) -> str:
 
 
 def write_routeros_ipv4(path: Path, networks):
-    list_name = "ustc_china_ipv4"
+    list_name = "block_cn_ipv4"
 
     lines = [
         "# Generated automatically by GitHub Actions",
@@ -350,7 +350,6 @@ def write_routeros_ipv4(path: Path, networks):
             "/ip firewall address-list add "
             f'list="{routeros_escape(list_name)}" '
             f"address={network} "
-            'comment="USTC CN-HK-MO-TW"'
         )
 
     lines.append("")
@@ -362,7 +361,7 @@ def write_routeros_ipv4(path: Path, networks):
 
 
 def write_routeros_ipv6(path: Path, networks):
-    list_name = "ustc_china_ipv6"
+    list_name = "block_cn_ipv6"
 
     lines = [
         "# Generated automatically by GitHub Actions",
@@ -379,7 +378,6 @@ def write_routeros_ipv6(path: Path, networks):
             "/ipv6 firewall address-list add "
             f'list="{routeros_escape(list_name)}" '
             f"address={network} "
-            'comment="USTC CN-HK-MO-TW"'
         )
 
     lines.append("")
@@ -464,10 +462,10 @@ def main():
         result_v6,
     )
 
-    txt_v4_path = OUTPUT_DIR / "ustc_china_ipv4.txt"
-    txt_v6_path = OUTPUT_DIR / "ustc_china_ipv6.txt"
-    rsc_v4_path = OUTPUT_DIR / "ustc_china_ipv4.rsc"
-    rsc_v6_path = OUTPUT_DIR / "ustc_china_ipv6.rsc"
+    txt_v4_path = OUTPUT_DIR / "block_ipv4.txt"
+    txt_v6_path = OUTPUT_DIR / "block_ipv6.txt"
+    rsc_v4_path = OUTPUT_DIR / "block_ipv4.rsc"
+    rsc_v6_path = OUTPUT_DIR / "block_ipv6.rsc"
 
     write_text(txt_v4_path, result_v4)
     write_text(txt_v6_path, result_v6)

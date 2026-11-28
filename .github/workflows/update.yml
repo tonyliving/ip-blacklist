@@ -1,0 +1,61 @@
+name: Update blacklist
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # GitHub Actions cron 使用 UTC
+    - cron: "15 19 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-blacklist
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate blacklist
+        run: |
+          python scripts/update.py
+
+      - name: Show generated metadata
+        run: |
+          cat output/metadata.json
+
+      - name: Validate generated files
+        run: |
+          test -s output/ipv4.txt
+          test -s output/ipv4.rsc
+          python -m json.tool output/metadata.json >/dev/null
+
+      - name: Commit changed files
+        run: |
+          if git diff --quiet -- output/; then
+            echo "Blacklist has not changed."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add output/
+          git commit -m "Update blacklist"
+          git push
