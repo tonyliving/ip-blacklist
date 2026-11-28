@@ -71,5 +71,5 @@ jobs:
           git diff --cached --stat
           git status --short
 
-          git commit -m "Update USTC China blacklist"
+          git commit -m "Update blacklist"
           git push
