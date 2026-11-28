@@ -443,12 +443,10 @@ def write_routeros_ipv4(
     path: Path,
     networks,
     list_name: str,
-    comment: str,
 ):
     """生成 RouterOS IPv4 address-list 导入脚本。"""
 
     safe_list_name = routeros_escape(list_name)
-    safe_comment = routeros_escape(comment)
 
     lines = [
         "# Generated automatically by GitHub Actions",
@@ -467,7 +465,6 @@ def write_routeros_ipv4(
             "/ip firewall address-list add "
             f'list="{safe_list_name}" '
             f"address={network} "
-            f'comment="{safe_comment}"'
         )
 
     lines.append("")
@@ -482,12 +479,10 @@ def write_routeros_ipv6(
     path: Path,
     networks,
     list_name: str,
-    comment: str,
 ):
     """生成 RouterOS IPv6 address-list 导入脚本。"""
 
     safe_list_name = routeros_escape(list_name)
-    safe_comment = routeros_escape(comment)
 
     lines = [
         "# Generated automatically by GitHub Actions",
@@ -506,7 +501,6 @@ def write_routeros_ipv6(
             "/ipv6 firewall address-list add "
             f'list="{safe_list_name}" '
             f"address={network} "
-            f'comment="{safe_comment}"'
         )
 
     lines.append("")

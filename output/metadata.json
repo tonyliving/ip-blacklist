@@ -5,35 +5,63 @@
   "china_ipv4_networks": 8318,
   "china_ipv6_networks": 3053,
   "files": {
+    "block_cn_ipv4.rsc": {
+      "bytes": 149963,
+      "sha256": "6aa1db83e9e7abbd8f35a7442c60615e1295f416e712dd121ad97dcc1445dea0"
+    },
+    "block_cn_ipv4.txt": {
+      "bytes": 32887,
+      "sha256": "b5a127598f93a2f2577aacb65e2d80320926654d4a4eda272ecb872e92d83068"
+    },
+    "block_cn_ipv6.rsc": {
+      "bytes": 5717,
+      "sha256": "34d419858f60a5e6a70d9b99e1b4195a38d5f8c3f242178fd9ceaa818ee84e82"
+    },
+    "block_cn_ipv6.txt": {
+      "bytes": 2107,
+      "sha256": "6ef9c567bad2ed68bc626fcce69a96873639b95f0f5479230781397ea2759722"
+    },
     "block_ipv4.rsc": {
-      "bytes": 150343,
-      "sha256": "64c982f9d4c8e275715b3493edb21398495fa7ebe91a326780714ed3bb0a8fa5"
+      "bytes": 733550,
+      "sha256": "b317a73a4e0eeae80f8fe07e044d4814542d2f3ec2297b75fe1434679634d581"
     },
     "block_ipv4.txt": {
-      "bytes": 32971,
-      "sha256": "1e79e0bc9335c5fb9bb0c7d5ce4a8eb94354889c310869c8e05f6d1c1480828d"
+      "bytes": 164386,
+      "sha256": "ef160eb067340790c3fd86960c9ebcd6480c1ac30ff1b03a7a7ff83e4eb01cb0"
     },
     "block_ipv6.rsc": {
-      "bytes": 5556,
-      "sha256": "3ed41b3174e7dd832eb06bdaab2415105b551d24ee04424a14e6141f8a543885"
+      "bytes": 18064,
+      "sha256": "5736da02516bdd590e2316d978941e4c72328f957248915fe4ebfaaea7a794b6"
     },
     "block_ipv6.txt": {
-      "bytes": 2014,
-      "sha256": "4490dfd45dfc964a887643a211a3bbfdd9fe22e8830a8a63a68e0e77e7346df9"
+      "bytes": 5657,
+      "sha256": "395ca0e573b8273abe1d71a6ec2e8ce1880c11f3ab588a9156733e91de81a093"
     }
   },
-  "generated_at": "2026-11-28T14:19:24.216554+00:00",
+  "filtered_ipv4_networks": 1949,
+  "filtered_ipv6_networks": 56,
+  "generated_at": "2026-11-28T14:43:20.005272+00:00",
   "ignored_ustc_lines": 0,
   "region_definition": "APNIC registration/delegation economy code",
+  "regional_ipv4_networks": 8318,
+  "regional_ipv6_networks": 3053,
   "regions": [
     "CN",
     "HK",
     "MO",
     "TW"
   ],
-  "result_ipv4_networks": 1953,
-  "result_ipv6_networks": 54,
-  "ustc_ipv4_networks": 9985,
-  "ustc_ipv6_networks": 205,
+  "result_ipv4_networks": 1949,
+  "result_ipv6_networks": 56,
+  "routeros_lists": {
+    "block_cn_ipv4.rsc": "block_cn_ipv4",
+    "block_cn_ipv6.rsc": "block_cn_ipv6",
+    "block_ipv4.rsc": "ustc_block_ipv4",
+    "block_ipv6.rsc": "ustc_block_ipv6"
+  },
+  "ustc_full_ipv4_networks": 9983,
+  "ustc_full_ipv6_networks": 208,
+  "ustc_ipv4_networks": 9983,
+  "ustc_ipv6_networks": 208,
   "ustc_source": "https://blackip.ustc.edu.cn/list.php?txt"
 }
