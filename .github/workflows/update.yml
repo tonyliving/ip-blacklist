@@ -45,6 +45,15 @@ jobs:
           test -s output/block_ipv4.rsc
           python -m json.tool output/metadata.json >/dev/null
 
+      - name: Show output files
+        run: |
+          echo "Generated files:"
+          find output -maxdepth 1 -type f \
+            -printf "%f %s bytes\n" | sort
+
+          echo "Git status before staging:"
+          git status --short
+
       - name: Commit changed files
         run: |
           git config user.name "github-actions[bot]"
@@ -59,6 +68,7 @@ jobs:
           fi
 
           echo "Files to be committed:"
+          git diff --cached --stat
           git status --short
 
           git commit -m "Update USTC China blacklist"
