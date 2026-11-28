@@ -117,6 +117,7 @@
 /ipv6 firewall address-list add list="block_ipv6" address=240e:b5d:825:9c00:d63a:2fff:fe1e:a888/128 
 /ipv6 firewall address-list add list="block_ipv6" address=240e:b60:72:c000:1c9b:bc26:3225:ac0c/128 
 /ipv6 firewall address-list add list="block_ipv6" address=240e:b62:734:4e01:d00c:960:bdce:c169/128 
+/ipv6 firewall address-list add list="block_ipv6" address=2600:1900:0:4001::101/128 
 /ipv6 firewall address-list add list="block_ipv6" address=2600:3c00::f03c:91ff:fe7c:8907/128 
 /ipv6 firewall address-list add list="block_ipv6" address=2600:3c01::f03c:93ff:fe03:ef00/128 
 /ipv6 firewall address-list add list="block_ipv6" address=2600:3c01::f03c:93ff:fe39:60b7/128 

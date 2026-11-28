@@ -569,6 +569,7 @@
 /ip firewall address-list add list="block_ipv4" address=34.32.48.56/32 
 /ip firewall address-list add list="block_ipv4" address=34.32.62.70/32 
 /ip firewall address-list add list="block_ipv4" address=34.32.109.14/32 
+/ip firewall address-list add list="block_ipv4" address=34.34.253.19/32 
 /ip firewall address-list add list="block_ipv4" address=34.36.93.230/32 
 /ip firewall address-list add list="block_ipv4" address=34.39.9.100/32 
 /ip firewall address-list add list="block_ipv4" address=34.41.139.193/32 
