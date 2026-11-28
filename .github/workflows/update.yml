@@ -41,8 +41,8 @@ jobs:
 
       - name: Validate generated files
         run: |
-          test -s output/ipv4.txt
-          test -s output/ipv4.rsc
+          test -s output/block_ipv4.txt
+          test -s output/block_ipv4.rsc
           python -m json.tool output/metadata.json >/dev/null
 
       - name: Commit changed files
