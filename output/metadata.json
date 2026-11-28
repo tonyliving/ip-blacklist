@@ -1,0 +1,39 @@
+{
+  "apnic_accepted_records": 15869,
+  "apnic_report_date": "20261128",
+  "apnic_source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest",
+  "china_ipv4_networks": 8318,
+  "china_ipv6_networks": 3053,
+  "files": {
+    "block_ipv4.rsc": {
+      "bytes": 150343,
+      "sha256": "64c982f9d4c8e275715b3493edb21398495fa7ebe91a326780714ed3bb0a8fa5"
+    },
+    "block_ipv4.txt": {
+      "bytes": 32971,
+      "sha256": "1e79e0bc9335c5fb9bb0c7d5ce4a8eb94354889c310869c8e05f6d1c1480828d"
+    },
+    "block_ipv6.rsc": {
+      "bytes": 5556,
+      "sha256": "3ed41b3174e7dd832eb06bdaab2415105b551d24ee04424a14e6141f8a543885"
+    },
+    "block_ipv6.txt": {
+      "bytes": 2014,
+      "sha256": "4490dfd45dfc964a887643a211a3bbfdd9fe22e8830a8a63a68e0e77e7346df9"
+    }
+  },
+  "generated_at": "2026-11-28T14:19:24.216554+00:00",
+  "ignored_ustc_lines": 0,
+  "region_definition": "APNIC registration/delegation economy code",
+  "regions": [
+    "CN",
+    "HK",
+    "MO",
+    "TW"
+  ],
+  "result_ipv4_networks": 1953,
+  "result_ipv6_networks": 54,
+  "ustc_ipv4_networks": 9985,
+  "ustc_ipv6_networks": 205,
+  "ustc_source": "https://blackip.ustc.edu.cn/list.php?txt"
+}
