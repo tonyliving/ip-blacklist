@@ -1,46 +1,46 @@
 {
   "apnic_accepted_records": 15885,
-  "apnic_report_date": "20261226",
+  "apnic_report_date": "20261227",
   "apnic_source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest",
   "china_ipv4_networks": 8321,
   "china_ipv6_networks": 3056,
   "files": {
     "block_cn_ipv4.rsc": {
-      "bytes": 173297,
-      "sha256": "c390d5221c5e78e741bf0896878e0f7a58211f1c0f012b5fdbde3b6134d97e64"
+      "bytes": 145273,
+      "sha256": "a19c66a3a63719dc8ce5d3f7220e579bf81e9fb8e8a6374fd95069c4e91decf4"
     },
     "block_cn_ipv4.txt": {
-      "bytes": 38461,
-      "sha256": "9d058732f4cb75fb51a563e9e36bbeee51aedf4bc034a604ba30e98ee9f4ec82"
+      "bytes": 32037,
+      "sha256": "70ac91c0fc537eaab2705c5ebd9f031b333a713e65d0abcc5cbbb6e79bfd6f11"
     },
     "block_cn_ipv6.rsc": {
-      "bytes": 2373,
-      "sha256": "e1369d32fed1409833f60794a94d7b3ff54ef321ccfb4b7ef47d51ed1828b7f6"
+      "bytes": 3092,
+      "sha256": "c2ee939facf75a5aed0b94ff2e95a81360e8dae99715c6693907692729e29cb2"
     },
     "block_cn_ipv6.txt": {
-      "bytes": 871,
-      "sha256": "77505588d3efe105d4f685a42ff3ab663c30156c897a57926829bf59298e02e8"
+      "bytes": 1156,
+      "sha256": "6b8364b01b6606bc7852841c521abbceb8836d90f6121e7e2923e96ed6b6bd73"
     },
     "block_ipv4.rsc": {
-      "bytes": 842032,
-      "sha256": "0af3566f48aa8c78217aeeac8eb4b344f9100816c6c33770e082b28d8c277448"
+      "bytes": 812920,
+      "sha256": "bcf6a30bfcf2aa7e7f67e44ec85f5984370f41c47328f1e25659d20eab6e84e0"
     },
     "block_ipv4.txt": {
-      "bytes": 189819,
-      "sha256": "23ae9d042b91faab8e118735fe816ddd4ac04b873da8c73130e78720609bca58"
+      "bytes": 182709,
+      "sha256": "6280c6d1bf92c4a17b0f244f46c14a59420fb35e1ae8191877264f312cb81a6e"
     },
     "block_ipv6.rsc": {
-      "bytes": 13619,
-      "sha256": "4520452625e9c8f5cc59251968f2bebae75b985ff12d5f2cc84eddbc12941331"
+      "bytes": 14397,
+      "sha256": "8d3bb912065a963fc358e8ce02299458cd2dc80d9e0912d3521f3e34c1c71356"
     },
     "block_ipv6.txt": {
-      "bytes": 3926,
-      "sha256": "7a9069a67f74c8d22159ce631e201015f0efdfd154718fba2c78925557d2d74c"
+      "bytes": 4232,
+      "sha256": "c9a5e665593d07ace10dd5a7d92982ad584b31ed3c60dddc1e374553502ce7a8"
     }
   },
-  "filtered_ipv4_networks": 2245,
-  "filtered_ipv6_networks": 22,
-  "generated_at": "2026-12-25T23:27:27.940372+00:00",
+  "filtered_ipv4_networks": 1885,
+  "filtered_ipv6_networks": 29,
+  "generated_at": "2026-12-26T22:49:38.742866+00:00",
   "ignored_ustc_lines": 0,
   "region_definition": "APNIC registration/delegation economy code",
   "regional_ipv4_networks": 8321,
@@ -51,17 +51,17 @@
     "MO",
     "TW"
   ],
-  "result_ipv4_networks": 2245,
-  "result_ipv6_networks": 22,
+  "result_ipv4_networks": 1885,
+  "result_ipv6_networks": 29,
   "routeros_lists": {
     "block_cn_ipv4.rsc": "block_cn_ipv4",
     "block_cn_ipv6.rsc": "block_cn_ipv6",
     "block_ipv4.rsc": "ustc_block_ipv4",
     "block_ipv6.rsc": "ustc_block_ipv6"
   },
-  "ustc_full_ipv4_networks": 11440,
-  "ustc_full_ipv6_networks": 162,
-  "ustc_ipv4_networks": 11440,
-  "ustc_ipv6_networks": 162,
+  "ustc_full_ipv4_networks": 11054,
+  "ustc_full_ipv6_networks": 170,
+  "ustc_ipv4_networks": 11054,
+  "ustc_ipv6_networks": 170,
   "ustc_source": "https://blackip.ustc.edu.cn/list.php?txt"
 }
